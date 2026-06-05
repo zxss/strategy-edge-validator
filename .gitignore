@@ -1,0 +1,9 @@
+# Данные (не коммитить — только код)
+scripts/*.csv
+scripts/tg_session*
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
